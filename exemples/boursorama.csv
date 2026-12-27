@@ -1,0 +1,8 @@
+dateOp;dateVal;label;category;categoryParent;amount;comment;accountNum;accountLabel;accountbalance;pointed
+2026-10-03;2026-10-03;"CARTE 02/10/26 CARREFOUR CITY
+CB*1234";"Alimentation";"Vie quotidienne";-23,40;;00012345678;BoursoBank;-580.47;Non
+2026-10-05;2026-10-05;"CARTE 01/10/26 BOUTIQUE.COM
+CB*1234";"Achats en ligne";"Vie quotidienne";-88,09;;00012345678;BoursoBank;-668.56;Non
+2026-10-06;2026-10-06;"VIR SEPA EMPLOYEUR SAS
+SALAIRE OCTOBRE";"Salaires et revenus";"Revenus";"2 150,00";;00012345678;BoursoBank;1481.44;Oui
+2026-10-07;2026-10-07;"PRLV SEPA FREE MOBILE";"Téléphone, internet";"Logement";-19,99;"forfait";00012345678;BoursoBank;1461.45;Non

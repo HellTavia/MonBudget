@@ -1,0 +1,10 @@
+Type;Libellé;Montant;Catégorie
+Entrée;Salaire;2150,00;Revenus
+Entrée;CAF;120;
+Sortie;Loyer;650;Logement
+Sortie;EDF;90;Logement
+Sortie;Courses;300;
+Sortie;Essence;80;Transport
+Sortie;Netflix;13,49;Abonnements
+Sortie;Restaurants;40;
+Sortie;Loisirs;60;
